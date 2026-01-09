@@ -1,0 +1,713 @@
+@font-face {
+    font-family: montserrat;
+    src: url(../webfonts/Montserrat-Regular.ttf);
+    font-family: Poppins;
+    src: url(../webfonts/Poppins-Regular.ttf);
+}
+
+.bg-gray {
+    background-color: #f7f7f7;
+}
+
+/* navbar css style */
+.navbar-nav .nav-link {
+    position: relative;
+    color: #000;
+}
+
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 7;
+    height: 2px;
+    width: 0;
+    background-color: black;
+    transition: width 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link.active {
+    color: black;
+}
+
+.navbar-nav .nav-link.active::after {
+    width: 100%;
+}
+
+#navbar {
+    background-color: transparent;
+    transition: all 0.4s ease;
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+#navbar .navbar-brand,
+#navbar .nav-link {
+    color: white !important;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+#navbar.scrolled {
+    background-color: white !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+#navbar.scrolled .navbar-brand,
+#navbar.scrolled .nav-link {
+    color: black !important;
+}
+
+/* navbar css style */
+
+
+header {
+    background-image: url(../imgs/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+}
+
+header h1 {
+    font-family: Poppins;
+    font-size: 60px;
+    font-weight: 200;
+    color: rgb(255, 255, 255);
+}
+
+header .icon {
+    width: 30px;
+    height: 30px;
+    background: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+
+header .layer {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+header h1::after {
+    content: "";
+    animation: typing 10s infinite;
+}
+
+@keyframes typing {
+
+    0% {
+        content: 'L';
+    }
+
+    2% {
+        content: 'La';
+    }
+
+    4% {
+        content: 'Lar';
+    }
+
+    6% {
+        content: 'Larr';
+    }
+
+    8% {
+        content: 'Larry';
+    }
+
+    10% {
+        content: 'Larry ';
+    }
+
+    12% {
+        content: 'Larry D';
+    }
+
+    14% {
+        content: 'Larry Da';
+    }
+
+    16% {
+        content: 'Larry Dan';
+    }
+
+    18% {
+        content: 'Larry Dani';
+    }
+
+    20% {
+        content: 'Larry Danie';
+    }
+
+    22% {
+        content: 'Larry Daniel';
+    }
+
+    24% {
+        content: 'Larry Daniels';
+    }
+
+    26% {
+        content: 'Larry Daniel';
+    }
+
+    28% {
+        content: 'Larry Danie';
+    }
+
+    30% {
+        content: 'Larry Dani';
+    }
+
+    32% {
+        content: 'Larry Dan';
+    }
+
+    34% {
+        content: 'Larry Da';
+    }
+
+    36% {
+        content: 'Larry D';
+    }
+
+    38% {
+        content: 'Larry ';
+    }
+
+    40% {
+        content: 'Larry';
+    }
+
+    42% {
+        content: 'Larr';
+    }
+
+    44% {
+        content: 'Lar';
+    }
+
+    46% {
+        content: 'La';
+    }
+
+    48% {
+        content: 'L';
+    }
+
+    50% {
+        content: '';
+    }
+
+    52% {
+        content: 'D';
+    }
+
+    54% {
+        content: 'De';
+    }
+
+    56% {
+        content: 'Dev';
+    }
+
+    58% {
+        content: 'Deve';
+    }
+
+    60% {
+        content: 'Devel';
+    }
+
+    62% {
+        content: 'Develo';
+    }
+
+    64% {
+        content: 'Develop';
+    }
+
+    66% {
+        content: 'Develope';
+    }
+
+    68% {
+        content: 'Developer';
+    }
+
+    70% {
+        content: 'Develope';
+    }
+
+    72% {
+        content: 'Develop';
+    }
+
+    74% {
+        content: 'Develo';
+    }
+
+    76% {
+        content: 'Devel';
+    }
+
+    78% {
+        content: 'Deve';
+    }
+
+    80% {
+        content: 'Dev';
+    }
+
+    82% {
+        content: 'De';
+    }
+
+    84% {
+        content: 'D';
+    }
+
+    86% {
+        content: '';
+    }
+
+    88% {
+        content: 'D';
+    }
+
+    90% {
+        content: 'De';
+    }
+
+    91% {
+        content: 'Des';
+    }
+
+    92% {
+        content: 'Desi';
+    }
+
+    93% {
+        content: 'Desig';
+    }
+
+    94% {
+        content: 'Design';
+    }
+
+    95% {
+        content: 'Designe';
+    }
+
+    96% {
+        content: 'Designer';
+    }
+
+    97% {
+        content: 'Designe';
+    }
+
+    98% {
+        content: 'Design';
+    }
+
+    99% {
+        content: 'Desig';
+    }
+
+    100% {
+        content: '';
+    }
+}
+
+
+/* header css end */
+
+
+/* about css start */
+#about {
+    .my-btn {
+
+        &:hover {
+            background-color: #fff !important;
+            color: #000 !important;
+        }
+    }
+
+    .imgs {
+        padding: 0 0 0 30px;
+    }
+
+
+
+    .imgs::after {
+        content: "";
+        width: 80%;
+        height: 80%;
+        position: absolute;
+        left: 0px;
+        bottom: -30px;
+        background-image: url(../imgs/dots.png);
+        background-repeat: repeat;
+        z-index: 1;
+
+    }
+
+    p {
+        font-family: Poppins;
+        color: rgb(52, 52, 52) !important;
+        font-weight: 400;
+    }
+}
+
+/* about css end */
+
+
+/* services css start */
+
+#services {
+    .title {
+        position: relative;
+    }
+
+    .title::after {
+        content: "";
+        width: 10%;
+        height: 40%;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 0px;
+        right: 0px;
+        top: 26px;
+        background-image: url(../imgs/dots.png);
+        background-repeat: repeat;
+        z-index: 1;
+    }
+
+    p {
+        font-family: Poppins;
+        font-size: 14px;
+        color: rgb(116, 129, 130) !important;
+
+    }
+
+    .icons {
+        width: 70px;
+        height: 70px;
+        transition: all .5s;
+
+        &:hover {
+            background-color: #000 !important;
+            color: #fff !important;
+        }
+    }
+}
+
+/* services css end */
+
+
+/* works css start */
+#works {
+    .title {
+        position: relative;
+    }
+
+    .title::after {
+        content: "";
+        width: 11%;
+        height: 40%;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 0px;
+        right: 0px;
+        top: 26px;
+        background-image: url(../imgs/dots.png);
+        background-repeat: repeat;
+        z-index: 1;
+    }
+
+    .layer {
+
+        transition: all .6s ease-in-out;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, .8);
+            box-shadow: 0px 0px 0px 8px rgba(0, 0, 0, 0.22) inset;
+            -webkit-box-shadow: 0px 0px 0px 8px rgba(0, 0, 0, 0.22) inset;
+            -moz-box-shadow: 0px 0px 0px 8px rgba(0, 0, 0, 0.22) inset;
+        }
+    }
+
+    .caption {
+        opacity: 1;
+        transition: all .6s ease-in-out;
+
+    }
+
+
+    .layer:hover .caption {
+        opacity: 1;
+    }
+
+    .caption .text {
+        transform: translateY(-30px);
+        transition: all .6s;
+        opacity: 0;
+    }
+
+    .layer:hover .text {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+
+    .caption .icon {
+        transform: translateY(30px);
+        transition: all .6s;
+        opacity: 0;
+    }
+
+    .layer:hover .icon {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+
+    .my-icon {
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        transition: all .6s;
+
+        &:hover {
+            background-color: #fff !important;
+            color: #000 !important;
+            border: 1px solid #000;
+        }
+    }
+
+    .nav-pills .nav-link {
+        background-color: #fff;
+        color: #000;
+        font-weight: bold;
+    }
+
+    .nav-pills .nav-link {
+        position: relative;
+        display: inline-block;
+    }
+
+    .nav-pills .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
+        height: 2px;
+        background-color: #000;
+        width: 100%;
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform 0.3s ease;
+    }
+
+    .nav-pills .nav-link.active::after {
+        transform: scaleX(1);
+    }
+
+}
+
+/* works css end */
+
+
+/* client css start */
+
+#clients {
+    .title {
+        position: relative;
+    }
+
+    .title::after {
+        content: "";
+        width: 15%;
+        height: 40%;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 0px;
+        right: 0px;
+        top: 26px;
+        background-image: url(../imgs/dots.png);
+        background-repeat: repeat;
+        z-index: 1;
+    }
+
+    .carousel-indicators button {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        transition: all .6s;
+        background-color: #bbb !important;
+    }
+
+    .carousel-indicators .active {
+        background-color: #869791 !important;
+    }
+
+    .carousel-indicators button:not(.active):hover {
+        background-color: #869791 !important;
+
+    }
+
+
+
+
+}
+
+/* client css end */
+
+
+
+/* team css start */
+
+#team {
+    .title {
+        position: relative;
+    }
+
+    .title::after {
+        content: "";
+        width: 11%;
+        height: 40%;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 0px;
+        right: 0px;
+        top: 26px;
+        background-image: url(../imgs/dots.png);
+        background-repeat: repeat;
+        z-index: 1;
+    }
+
+    .layer {
+        width: 20%;
+        height: 20%;
+        background-color: #ffffffdf;
+        transition: all 1s;
+        opacity: 0;
+    }
+
+    .card-img {
+        overflow: hidden;
+    }
+
+    .card:hover .layer {
+        transform: rotateY(360deg);
+        opacity: 1;
+        width: 97%;
+        height: 97%;
+    }
+
+    .card-img img {
+        transition: all .6s;
+    }
+
+    .card-img:hover img {
+        transform: scale(1.2);
+    }
+
+    .card-body:hover .layer {
+        transform: rotateY(360deg);
+        opacity: 1;
+        width: 97%;
+        height: 97%;
+    }
+
+    .icon {
+        width: 40px;
+        height: 40px;
+        transition: all .5s;
+
+        &:hover {
+            background-color: #fff !important;
+            color: #000 !important;
+            border: 1px solid black !important;
+        }
+    }
+}
+
+/* team css end */
+
+#contact {
+    .title {
+        position: relative;
+    }
+
+    .title::after {
+        content: "";
+        width: 27%;
+        height: 40%;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 0px;
+        right: 0px;
+        top: 26px;
+        background-image: url(../imgs/dots.png);
+        background-repeat: repeat;
+        z-index: 1;
+    }
+
+    .contact-box {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .icon-circle {
+        width: 60px;
+        height: 60px;
+        background-color: #f8f9fa;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 1rem auto;
+        transition: all .6s;
+
+        &:hover {
+            background-color: #000 !important;
+            color: #fff !important;
+        }
+    }
+
+    .icon-circle:hover i {
+        color: #fff !important;
+    }
+
+    .contact-info .text-muted {
+        word-wrap: break-word;
+        max-width: 100%;
+    }
+
+    .container {
+        max-width: 960px;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: none !important;
+        box-shadow: none !important;
+        border-color: inherit !important;
+    }
+
+    button:hover {
+        background-color: #fff !important;
+        color: #000 !important;
+    }
+
+    textarea {
+        resize: none !important;
+    }
+}
